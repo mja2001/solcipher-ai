@@ -1,0 +1,150 @@
+.audit-compliance {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.empty-state {
+  padding: 60px 40px;
+  text-align: center;
+  color: var(--text-secondary);
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+}
+
+.compliance-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.compliance-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 25px;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.compliance-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.card-check {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: var(--success-color);
+}
+
+.compliance-card h4 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.compliance-percentage {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.audit-table-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.audit-table-section h3 {
+  color: var(--text-primary);
+  font-size: 1.3rem;
+}
+
+.audit-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.audit-table thead {
+  background-color: var(--bg-primary);
+  border-bottom: 2px solid var(--border-color);
+}
+
+.audit-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.audit-table td {
+  padding: 15px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.audit-table tbody tr:hover {
+  background-color: var(--bg-primary);
+}
+
+.cell-name {
+  color: var(--text-primary);
+  font-weight: 500;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: white;
+}
+
+.badge.risk-low {
+  background-color: var(--success-color);
+}
+
+.badge.risk-medium {
+  background-color: var(--warning-color);
+}
+
+.badge.risk-high {
+  background-color: var(--danger-color);
+}
+
+.badge.risk-critical {
+  background-color: var(--critical-color);
+}
+
+@media (max-width: 1024px) {
+  .compliance-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .compliance-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .audit-table th,
+  .audit-table td {
+    padding: 12px;
+    font-size: 0.85rem;
+  }
+
+  .cell-name {
+    max-width: 150px;
+  }
+}

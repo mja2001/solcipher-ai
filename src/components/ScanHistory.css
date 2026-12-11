@@ -1,0 +1,91 @@
+.scan-history {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.empty-state {
+  padding: 60px 40px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.history-table thead {
+  background-color: var(--bg-primary);
+  border-bottom: 2px solid var(--border-color);
+}
+
+.history-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.history-table td {
+  padding: 15px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.history-table tbody tr:hover {
+  background-color: var(--bg-primary);
+}
+
+.cell-name {
+  color: var(--text-primary);
+  font-weight: 500;
+  max-width: 250px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: white;
+}
+
+.badge.risk-low {
+  background-color: var(--success-color);
+}
+
+.badge.risk-medium {
+  background-color: var(--warning-color);
+}
+
+.badge.risk-high {
+  background-color: var(--danger-color);
+}
+
+.badge.risk-critical {
+  background-color: var(--critical-color);
+}
+
+@media (max-width: 768px) {
+  .scan-history {
+    overflow-x: auto;
+  }
+
+  .history-table th,
+  .history-table td {
+    padding: 12px;
+    font-size: 0.85rem;
+  }
+
+  .cell-name {
+    max-width: 150px;
+  }
+}
