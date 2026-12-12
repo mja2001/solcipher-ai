@@ -289,6 +289,6 @@ MIT License — See LICENSE file for details
 
 ---
 
-**Made with ❤️ by [Alayham Almajali](https://linkedin.com)**
+**Made by [Alayham Almajali](https://linkedin.com)**
 
 *Zero-Upload DLP Vault | AES-256-GCM Encryption | UAE FPDL Compliance | Solana Integration*
